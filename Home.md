@@ -5,7 +5,10 @@ I created this skill for my 86 year old Grandma loved to use facebook to keep up
 
 ## How to use Facebook Group Reader
 To use this skill you must link your facebook account.
-Then you must configure which facebook group you wish Alexa to read.  To do so please say the following to Alexa:
+
+Then you must configure which facebook group you wish Alexa to read.  In order for this to work you need to be admin of the facebook group. I created a special group for my family and made everyone in it admin.  Not ideal but we are limited by the facebook API.
+
+To configure the Facebook group  please say the following to Alexa:
 
 "Alexa ask Facebook Group to Configure Group"
 
