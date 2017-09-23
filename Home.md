@@ -23,9 +23,9 @@ To change the group just re-day the Configure Group commands.
 
 Alexa will remember the last group you configured.  You only have to configure group once and it will remember.  I did this say my Grandma only has to remember to say, "Alexa as Facebook Group to Read"
 
-##Terms of Use
+## Terms of Use
 This is a use at your own risk skill.  I built it for my grandma but am making it available generally.  
 
-##Privacy Policy
+## Privacy Policy
 * This skill saves the facebook group id which is visible in the browser URL
 This skill does not capture or save any personal information.  
