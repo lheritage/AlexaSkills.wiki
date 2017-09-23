@@ -30,5 +30,6 @@ Alexa will remember the last group you configured.  You only have to configure g
 This is a use at your own risk skill.  I built it for my grandma but am making it available generally.  
 
 ## Privacy Policy
-* This skill saves the facebook group id which is visible in the browser URL
-This skill does not capture or save any personal information.  
+* This skill saves the facebook group id which is visible in the browser URL. So it is a publicly visible ID.  This id is saved in the Alexa Skill SDK dynamoDB.  
+* This skill does not capture or save any personal information. 
+* If you do not wish to use the skill anymore simply unlink your account in the Alexa Skills app
