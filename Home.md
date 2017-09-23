@@ -4,7 +4,7 @@
 I created this skill for my 86 year old Grandma loved to use facebook to keep up with what the grandchildren and great grandchildren were up to.  However, a small stroke took her sight and she can no longer see well enough to use her ipad.   I created this skill so she can ask her Amazon dot to read our family group's feed. 
 
 ## How to use Facebook Group Reader
-To use this skill you must link your facebook account.
+To use this skill you must link your facebook account.  Link your account in the Alexa Skills mobile app. 
 
 Then you must configure which facebook group you wish Alexa to read.  In order for this to work you need to be admin of the facebook group. I created a special group for my family and made everyone in it admin.  Not ideal but we are limited by the facebook API.
 
